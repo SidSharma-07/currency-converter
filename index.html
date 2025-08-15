@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container">
+        <h2>Currency Converter</h2>
+        <form action="">
+            <div class="amount">
+                <p>Enter Amount:</p>
+                <input type="number" name="amount" value="1" id="input1">
+            </div>
+            <div class="dropdown">
+                
+                <div class="from">
+                    <p><i>From</i></p>
+                    <div class="select-cont">
+                        <img src="https://flagsapi.com/US/shiny/64.png" id="img1">
+                        <select name="from" >
+                        <!-- <option value="USD" selected>USD</option>  <!-- here USD is selected as default option -->
+                        so we don't have to keep select => required as even if user doen't provide any value, it'll go with USD-->
+                    </select>
+                    </div>
+                </div>
+                <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                <div class="to">
+                    <p><i>To</i></p>
+                    <div class="select-cont">
+                        <img src="https://flagsapi.com/IN/shiny/64.png" id="img2">
+                        <select name="to" >
+                        <!-- <option value="USD" selected>USD</option>   here USD is selected as default option -
+                        so we don't have to keep select => required as even if user doen't provide any value, it'll go with USD-->
+                    </select>
+                    </div>
+                </div>
+            </div>
+            <p id="para">1 USD = 80INR</p>
+            <div class="sendit" id="abc">
+                Get Exchange value
+                <!-- <button type="submit" id="abc">Get Exchanged value</button>  button was not used here becaue whenever button is pressed as in submit 
+                 option, it reloads the whole page which we don't want as reloading will change 'from' and 'to' already selected-->
+            </div>
+        </form>
+    </div>
+    <script src="code.js"></script>
+    <script src="first.js"></script>
+</body>
+</html>
+
+
+<!-- 
+<body >
+    <div class="outer">
+        <div class="inner">
+            <h2 id="head2">Currency Converter</h2>
+            <form action="">
+                <label for="how_much">
+                    <p id="para">Enter Amount:</p>
+                    <input type="text" name="how_much" id="Amount">
+                </label>
+            </form>
+            <div id="data">
+                <div id="from">
+                    <p>From:</p>
+                    <form action="">
+                        <select name="" id=""></select>
+                    </form>
+                </div>
+                jai ho
+                <div id="to"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="first.js"></script>
+</body> -->
